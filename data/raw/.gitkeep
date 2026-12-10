@@ -1,0 +1,15 @@
+marketpulse/
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── sample/
+├── src/
+│   ├── ingestion/
+│   ├── preprocessing/
+│   ├── analytics/
+│   └── models/
+├── sql/
+├── tests/
+├── docs/
+├── README.md
+└── requirements.txt
